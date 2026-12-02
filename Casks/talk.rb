@@ -1,6 +1,6 @@
 cask "talk" do
-  version "1.6.4"
-  sha256 "6f4872f836876a074234c222e5e94e7f1f06e7e3790b51bb49c6cba83ae299ff"
+  version "1.6.5"
+  sha256 "70ea0f4b28d146f7caf027f60d1ad458cebf36a96767e6f03dc3ef72d930761b"
 
   url "https://github.com/SaranH8/homebrew-talk/releases/download/v#{version}/TALK-v#{version}.dmg"
   name "TALK"
